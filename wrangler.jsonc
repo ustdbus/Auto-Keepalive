@@ -1,0 +1,18 @@
+{
+  "name": "auto-keepalive",
+  "main": "latest-worker.js",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  "observability": {
+    "enabled": true
+  },
+  "kv_namespaces": [
+    {
+      "binding": "DB",
+      "id": "516275d85650470f818142570138ab38"
+    }
+  ],
+  "triggers": {
+    "crons": ["*/5 * * * *"]
+  }
+}
